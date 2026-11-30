@@ -47,7 +47,6 @@ payload:
   # Anthropic / Network
   - IP-CIDR,160.79.104.0/21,no-resolve
   - IP-CIDR6,2607:6bc0::/32,no-resolve
-  - IP-ASN,399358,no-resolve
 
   # Anthropic / Third-Party
   - DOMAIN,anthropic-com.ghost.io
@@ -165,7 +164,6 @@ payload:
   - DOMAIN-SUFFIX,observeit.net
   - DOMAIN-SUFFIX,segment.io
   - DOMAIN-SUFFIX,stripe.com
-  - IP-ASN,14061,no-resolve
 
   # CrewAI / Core
   - DOMAIN-SUFFIX,crewai.com
@@ -354,7 +352,6 @@ payload:
   - IP-CIDR,24.199.123.28/32,no-resolve
   - IP-CIDR,64.23.132.171/32,no-resolve
   - IP-CIDR6,2604:f20::/32,no-resolve
-  - IP-ASN,401518,no-resolve
 
   # OpenAI / Third-Party
   - DOMAIN,openai-api.arkoselabs.com
