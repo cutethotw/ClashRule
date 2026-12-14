@@ -1,0 +1,32 @@
+# 🎯 国内流量  |  ChinaServices
+# 保留常用国内平台和资源域。知识库、家庭服务等私人域名建议在 Custom_Direct.list 维护。
+# 仅写匹配条件。动作由主 INI 指定，域名不带协议、路径或星号，网段统一加 no-resolve。
+
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,toutiaoapi.com
+DOMAIN-SUFFIX,zijieapi.com
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,bytedance.com
+DOMAIN-SUFFIX,bytedance.net
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,deepseek.cn
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,moonshot.cn
+DOMAIN-SUFFIX,aliyuncs.com
+DOMAIN-SUFFIX,aliyun.com
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,tencent.com
+DOMAIN-SUFFIX,baidu.com
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,jd.com
+DOMAIN-SUFFIX,163.com
+DOMAIN-SUFFIX,126.com
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,360.cn
+DOMAIN-SUFFIX,weiboimg.com
+DOMAIN-SUFFIX,sinaimg.cn
+DOMAIN-SUFFIX,xhscdn.com

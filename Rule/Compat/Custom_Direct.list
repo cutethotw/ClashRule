@@ -1,0 +1,33 @@
+# 🎯 国内流量  |  Custom_Direct
+# 远程桌面、DDNS 和指定 Emby 直连例外。去除共享 Akamai 后缀、进程名及模糊关键字。
+# 保留自定义的 6 个单地址，请随服务变更复核。若只希望某个主机直连，使用 DOMAIN。
+# 仅写匹配条件。动作由主 INI 指定，域名不带协议、路径或星号，网段统一加 no-resolve。
+# https://raw.githubusercontent.com/cutethotw/ClashRule/d927f478d603c760f3e957f741b7def961033d8a/Rule/Custom_Direct.list
+
+DOMAIN-SUFFIX,noak.me
+DOMAIN-SUFFIX,oray.net
+DOMAIN-SUFFIX,todesk.com
+DOMAIN-SUFFIX,kylinlot.com
+DOMAIN,api.nopecha.com
+DOMAIN,www2.deepl.com
+DOMAIN-SUFFIX,quickconnect.to
+DOMAIN-SUFFIX,dyndns.com
+DOMAIN-SUFFIX,dyndns.org
+DOMAIN-SUFFIX,p.once.im
+DOMAIN-SUFFIX,g.once.im
+DOMAIN-SUFFIX,idshare001.me
+DOMAIN-SUFFIX,anydesk.com
+DOMAIN-SUFFIX,xiaoyuz.f3322.net
+DOMAIN-SUFFIX,central-world.org
+DOMAIN-SUFFIX,imgse.com
+DOMAIN-SUFFIX,cdnlz22.com
+DOMAIN-SUFFIX,metaglide.org
+DOMAIN-SUFFIX,nxonearth.com
+DOMAIN-SUFFIX,y-too.com
+DOMAIN-SUFFIX,embyvip.org
+IP-CIDR,34.150.118.205/32,no-resolve
+IP-CIDR,34.92.109.8/32,no-resolve
+IP-CIDR,199.15.79.112/32,no-resolve
+IP-CIDR,199.15.77.199/32,no-resolve
+IP-CIDR,199.15.77.232/32,no-resolve
+IP-CIDR,103.135.250.65/32,no-resolve

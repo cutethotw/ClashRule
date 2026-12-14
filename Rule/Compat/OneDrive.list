@@ -1,0 +1,21 @@
+# ☁️ OneDrive  |  OneDrive
+# OneDrive、分享短链与 SharePoint 沿用云盘分组，优先于 live.com 和微软通用规则。
+# 仅写匹配条件。动作由主 INI 指定，域名不带协议、路径或星号，网段统一加 no-resolve。
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/OneDrive/OneDrive.yaml
+# 基于 blackmatrix7/ios_rule_script，筛选并去重，部分域名有增补。GPL-2.0，见 LICENSES。
+
+DOMAIN-SUFFIX,1drv.com
+DOMAIN-SUFFIX,livefilestore.com
+DOMAIN-SUFFIX,microsoftpersonalcontent.com
+DOMAIN-SUFFIX,oneclient.sfx.ms
+DOMAIN-SUFFIX,onedrive.com
+DOMAIN-SUFFIX,onedrive.live.com
+DOMAIN-SUFFIX,photos.live.com
+DOMAIN-SUFFIX,sharepoint.com
+DOMAIN-SUFFIX,sharepointonline.com
+DOMAIN-SUFFIX,skydrive.wns.windows.com
+DOMAIN-SUFFIX,spoprod-a.akamaihd.net
+DOMAIN-SUFFIX,storage.live.com
+DOMAIN-SUFFIX,storage.msn.com
+DOMAIN-SUFFIX,1drv.ms
+DOMAIN-SUFFIX,onedriveusercontent.com

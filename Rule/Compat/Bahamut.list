@@ -1,0 +1,9 @@
+# 🐉 巴哈姆特  |  Bahamut
+# 巴哈姆特与动画疯保留专属域名，剔除证书机构和公共网络服务。
+# 仅写匹配条件。动作由主 INI 指定，域名不带协议、路径或星号，网段统一加 no-resolve。
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Bahamut/Bahamut.yaml
+# 基于 blackmatrix7/ios_rule_script，筛选并去重，部分域名有增补。GPL-2.0，见 LICENSES。
+
+DOMAIN,bahamut.akamaized.net
+DOMAIN-SUFFIX,bahamut.com.tw
+DOMAIN-SUFFIX,gamer.com.tw

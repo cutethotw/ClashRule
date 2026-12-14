@@ -1,0 +1,22 @@
+# 🚀 国外流量  |  Custom_Proxy
+# 修正裸域名 bangumi.moe。Apple Relay 沿用国外出口，Emby 专属域名归入 Emby 组。
+# Google 静态资源放在应用组之后，PikPak 仅保留专属域名。
+# 仅写匹配条件。动作由主 INI 指定，域名不带协议、路径或星号，网段统一加 no-resolve。
+# https://raw.githubusercontent.com/cutethotw/ClashRule/d927f478d603c760f3e957f741b7def961033d8a/Rule/Custom_Proxy.list
+
+DOMAIN-SUFFIX,gw.sky-ip.net
+DOMAIN-SUFFIX,binance.com
+DOMAIN-SUFFIX,bnbstatic.com
+DOMAIN-SUFFIX,livednow.com
+DOMAIN-SUFFIX,423down.com
+DOMAIN-SUFFIX,javdb.com
+DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,bangumi.moe
+DOMAIN-SUFFIX,mypikpak.com
+DOMAIN-SUFFIX,mypikpak.net
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN-SUFFIX,npmjs.org
+DOMAIN-SUFFIX,npm.community
+IP-CIDR,207.148.64.114/32,no-resolve

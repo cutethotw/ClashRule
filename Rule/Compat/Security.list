@@ -1,0 +1,9 @@
+# 🛑 隐私拦截  |  Security
+# 沿用原有 4 条运营商隐私规则，默认 REJECT。运营商业务异常时可临时切到 DIRECT。
+# 仅写匹配条件。动作由主 INI 指定，域名不带协议、路径或星号，网段统一加 no-resolve。
+# https://raw.githubusercontent.com/cutethotw/ClashRule/d927f478d603c760f3e957f741b7def961033d8a/Rule/Security.yaml
+
+DOMAIN,dm.wo.com.cn
+DOMAIN,zzhc.vnet.cn
+DOMAIN,typdm.tydevice.com
+DOMAIN-SUFFIX,fxltsbl.com

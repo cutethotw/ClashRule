@@ -1,0 +1,54 @@
+# 🎬 Emby  |  Emby
+# Emby 仅收明确的主机和服务域。原来的 161.97.148.156/24 按单机意图收窄成 /32。
+# 个人强制直连项仍在 Custom_Direct.list 中，先于本表。若确实要接管整个网段，请显式改成 161.97.148.0/24。
+# 仅写匹配条件。动作由主 INI 指定，域名不带协议、路径或星号，网段统一加 no-resolve。
+# https://raw.githubusercontent.com/cutethotw/ClashRule/d927f478d603c760f3e957f741b7def961033d8a/Rule/Emby.yaml
+# https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Emby/Emby.yaml
+# 基于 blackmatrix7/ios_rule_script，筛选并去重，部分域名有增补。GPL-2.0，见 LICENSES。
+
+DOMAIN-SUFFIX,emby.riches.cloud
+DOMAIN-SUFFIX,emby.misakaf.xyz
+DOMAIN-SUFFIX,embyaz.misakaf.xyz
+DOMAIN-SUFFIX,emby.milkcat.net
+DOMAIN-SUFFIX,zf.hk01.77is.top
+DOMAIN-SUFFIX,sg.gcx920110.com
+DOMAIN-SUFFIX,hs.gcx920110.com
+DOMAIN-SUFFIX,play.charontv.com
+DOMAIN-SUFFIX,wptv.ii00.cc
+DOMAIN-SUFFIX,wgtv.ii00.cc
+DOMAIN-SUFFIX,maoxiong.cloud
+DOMAIN-SUFFIX,emby.vault647.com
+DOMAIN,emby.enjoyit.eu.org
+DOMAIN,emby.lcloud.wiki
+DOMAIN-SUFFIX,agahk1.jmsooo.com
+DOMAIN-SUFFIX,agajp1.jmsooo.com
+DOMAIN-SUFFIX,agasg1.jmsooo.com
+DOMAIN-SUFFIX,aws.jmsooo.com
+DOMAIN-SUFFIX,cf1.jmsooo.com
+DOMAIN-SUFFIX,emby.cjpc.cc
+DOMAIN-SUFFIX,emby.cjpc.tv
+DOMAIN-SUFFIX,emby.cjpc.xyz
+DOMAIN-SUFFIX,emby.cristiamo.top
+DOMAIN-SUFFIX,emby.flowercloud.yt
+DOMAIN-SUFFIX,emby.immtel.com
+DOMAIN-SUFFIX,emby.maying.club
+DOMAIN-SUFFIX,emby.mcwy.me
+DOMAIN-SUFFIX,emby.mdss.cloud
+DOMAIN-SUFFIX,emby.neko.edu.rs
+DOMAIN-SUFFIX,emby.nexitally.com
+DOMAIN-SUFFIX,emby.nyancat.net
+DOMAIN-SUFFIX,emby.ok.edu.hk
+DOMAIN-SUFFIX,emby.paoche.ooo
+DOMAIN-SUFFIX,emby.prprcloud.com
+DOMAIN-SUFFIX,emby.wtf
+DOMAIN-SUFFIX,emby.xeton.dev
+DOMAIN-SUFFIX,emby.ytoo.li
+DOMAIN-SUFFIX,embymv.tk
+DOMAIN-SUFFIX,embyplus.org
+DOMAIN-SUFFIX,embyserver.ga
+DOMAIN-SUFFIX,hinet.jmsooo.com
+DOMAIN-SUFFIX,line.emby.men
+DOMAIN-SUFFIX,ntt1.jmsooo.com
+DOMAIN-SUFFIX,poloemby.xyz
+DOMAIN-SUFFIX,pornemby.club
+IP-CIDR,161.97.148.156/32,no-resolve

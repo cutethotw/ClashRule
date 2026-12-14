@@ -1,0 +1,21 @@
+# 🚀 国外流量  |  Google
+# Google 通用服务排在 AI、FCM、Discord 和 YouTube 之后。通用对象存储按国外流量处理。
+# 仅写匹配条件。动作由主 INI 指定，域名不带协议、路径或星号，网段统一加 no-resolve。
+
+DOMAIN-SUFFIX,googleapis.cn
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,gstatic.cn
+DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,ggpht.cn
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,googleapis.net
+DOMAIN-SUFFIX,google.dev
+DOMAIN-SUFFIX,googleblog.com
+DOMAIN-SUFFIX,googlemail.com
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,googlecode.com

@@ -1,0 +1,45 @@
+# 📺 Bilibili  |  Bilibili
+# B 站页面、API 和播放域名统一选路，移除公共 DNS 地址。国内默认直连，可手选港澳台节点。
+# 仅写匹配条件。动作由主 INI 指定，域名不带协议、路径或星号，网段统一加 no-resolve。
+# https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/ecd741b702ad91225cd83303f6854cc1a43dc696/Clash/Ruleset/BilibiliHMT.list
+# https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/ecd741b702ad91225cd83303f6854cc1a43dc696/Clash/Ruleset/Bilibili.list
+# 基于 ACL4SSR/ACL4SSR，筛选并去重，部分域名有增补。CC BY-SA 4.0，见 LICENSES。
+
+DOMAIN,upos-hz-mirrorakam.akamaized.net
+DOMAIN-SUFFIX,acg.tv
+DOMAIN-SUFFIX,acgvideo.com
+DOMAIN-SUFFIX,b23.tv
+DOMAIN-SUFFIX,bigfun.cn
+DOMAIN-SUFFIX,bigfunapp.cn
+DOMAIN-SUFFIX,biliapi.com
+DOMAIN-SUFFIX,biliapi.net
+DOMAIN-SUFFIX,bilibili.co
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,bilibili.tv
+DOMAIN-SUFFIX,biligame.com
+DOMAIN-SUFFIX,biligame.net
+DOMAIN-SUFFIX,biliimg.com
+DOMAIN-SUFFIX,biliintl.co
+DOMAIN-SUFFIX,bilivideo.cn
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN-SUFFIX,hdslb.com
+DOMAIN-SUFFIX,im9.com
+DOMAIN-SUFFIX,smtcdns.net
+DOMAIN,p-bstarstatic.akamaized.net
+DOMAIN,upos-bstar-mirrorakam.akamaized.net
+DOMAIN,upos-bstar1-mirrorakam.akamaized.net
+DOMAIN-SUFFIX,biliintl.com
+DOMAIN-SUFFIX,bstarstatic.com
+DOMAIN-SUFFIX,bilivideo.net
+DOMAIN-SUFFIX,bili2233.cn
+DOMAIN-SUFFIX,bilibili.cn
+DOMAIN-SUFFIX,bilibili.net
+DOMAIN-SUFFIX,biligame.cn
+DOMAIN-SUFFIX,bilibili.cc
+DOMAIN-SUFFIX,hdslb.net
+DOMAIN-SUFFIX,hdslb.org
+DOMAIN-SUFFIX,bilicdn1.com
+DOMAIN-SUFFIX,bilicdn2.com
+DOMAIN-SUFFIX,bilicdn3.com
+DOMAIN-SUFFIX,bilicdn4.com
+DOMAIN-SUFFIX,bilicdn5.com

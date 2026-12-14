@@ -1,0 +1,26 @@
+# 📍 社区出口  |  Community
+# 原 IP 归属地组改为社区出口，默认跟随国内流量。保留常用社区，取消 B 站、公共 DNS、大段 CDN 和内置动作。
+# 按站点切换会影响该域的多项请求，不能单独识别发帖、登录等操作，也无法保证平台显示的地区。
+# 仅写匹配条件。动作由主 INI 指定，域名不带协议、路径或星号，网段统一加 no-resolve。
+
+DOMAIN-SUFFIX,weibo.cn
+DOMAIN-SUFFIX,weibo.com
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,rednote.com
+DOMAIN-SUFFIX,zhihu.com
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,kuaishou.com
+DOMAIN,tieba.baidu.com
+DOMAIN,c.tieba.baidu.com
+DOMAIN,tbmsg.baidu.com
+DOMAIN,bbs-api.mihoyo.com
+DOMAIN,bbs-api.miyoushe.com
+DOMAIN,api.coolapk.com
+DOMAIN,api2.coolapk.com
+DOMAIN,bbs.nga.cn
+DOMAIN,nga.178.com
+DOMAIN,bbs.mobileapi.hupu.com
+DOMAIN,cmt.ithome.com
+DOMAIN,api.xiaoheihe.cn
+DOMAIN,api.taptapdada.com
